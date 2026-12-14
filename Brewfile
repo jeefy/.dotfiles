@@ -1,7 +1,7 @@
 tap "hashicorp/tap"
 tap "linuxkit/linuxkit"
 tap "oven-sh/bun"
-tap "ublue-os/tap"
+tap "ublue-os/tap", trusted: true
 tap "valkyrie00/bbrew", "https://github.com/Valkyrie00/homebrew-bbrew"
 # Run your GitHub Actions locally
 brew "act"
@@ -223,6 +223,7 @@ flatpak "io.github.peazip.PeaZip"
 flatpak "io.gitlab.adhami3310.Impression"
 flatpak "io.missioncenter.MissionCenter"
 flatpak "io.podman_desktop.PodmanDesktop"
+flatpak "io.thepeoples.T3Code", remote: "thepeoples"
 flatpak "it.mijorus.gearlever"
 flatpak "la.ogri.strongbox"
 flatpak "me.iepure.devtoolbox"
