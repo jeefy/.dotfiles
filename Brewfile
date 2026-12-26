@@ -2,7 +2,7 @@ tap "hashicorp/tap"
 tap "linuxkit/linuxkit"
 tap "oven-sh/bun"
 tap "ublue-os/tap", trusted: true
-tap "valkyrie00/bbrew", "https://github.com/Valkyrie00/homebrew-bbrew"
+tap "valkyrie00/bbrew", "https://github.com/Valkyrie00/homebrew-bbrew", trusted: { formulae: ["bbrew"] }
 # Run your GitHub Actions locally
 brew "act"
 # GitOps Continuous Delivery for Kubernetes
@@ -13,6 +13,8 @@ brew "atuin", link: false
 brew "bash-preexec"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# TUI for managing Homebrew, Flatpak, and Mac App Store packages
+brew "bbrew"
 # Manage your dotfiles across multiple diverse machines, securely
 brew "chezmoi"
 # CLI to install, manage & troubleshoot Kubernetes clusters running Cilium
@@ -133,8 +135,6 @@ brew "hashicorp/tap/packer", trusted: true
 brew "linuxkit/linuxkit/linuxkit", args: ["HEAD"], trusted: true
 # Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
 brew "oven-sh/bun/bun", trusted: true
-# Modern TUI for managing Homebrew packages and casks on macOS and Linux
-brew "valkyrie00/bbrew/bbrew", trusted: true
 # Terminal-based AI coding assistant
 cask "claude-code"
 # Brings the power of Copilot coding agent directly to your terminal
@@ -200,12 +200,12 @@ flatpak "com.github.PintaProject.Pinta"
 flatpak "com.github.rafostar.Clapper"
 flatpak "com.github.tchx84.Flatseal"
 flatpak "com.github.zocker_160.SyncThingy"
-flatpak "com.github.zocker_160.SyncThingy"
 flatpak "com.google.Chrome"
 flatpak "com.logseq.Logseq"
 flatpak "com.mattjakeman.ExtensionManager"
 flatpak "com.obsproject.Studio"
 flatpak "com.onepassword.OnePassword", remote: "https://downloads.1password.com/linux/flatpak/repo/"
+flatpak "com.overwolf.curseforge"
 flatpak "com.raggesilver.BlackBox"
 flatpak "com.slack.Slack"
 flatpak "com.spotify.Client"
@@ -241,7 +241,6 @@ flatpak "org.gnome.Calendar"
 flatpak "org.gnome.Characters"
 flatpak "org.gnome.Connections"
 flatpak "org.gnome.Contacts"
-flatpak "org.gnome.DejaDup"
 flatpak "org.gnome.DejaDup"
 flatpak "org.gnome.FileRoller"
 flatpak "org.gnome.Firmware"

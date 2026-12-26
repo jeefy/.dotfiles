@@ -112,7 +112,8 @@ alias kctx=kubectx
 alias dslrcam-log='journalctl --user -u dslrcam -f'
 alias dslrcam-restart='systemctl --user restart dslrcam'
 
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+# Bluefin's /etc/profile.d/brew.sh already adds Homebrew after the system paths; only set it up where that's missing
+[ -z "${HOMEBREW_PREFIX:-}" ] && eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
 source <(kubectl completion zsh)
 
